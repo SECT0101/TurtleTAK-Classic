@@ -14,9 +14,9 @@ For the **LAN Turtle Hub**, use [TurtleTAK Hub Edition](https://github.com/SECT0
 
 ## On the TAK map
 
-<p align="center"><img src="docs/atak-classic.jpg" width="49%" alt="ATAK: TURTLE-SD and TURTLE-MK1 markers with alert markers and the alerts in GeoChat (mockup, demo data)"> <img src="docs/wintak-classic.jpg" width="49%" alt="WinTAK: TURTLE-SD point details, alert markers and the alerts in chat (mockup, demo data)"></p>
+<p align="center"><img src="docs/atak-classic.jpg" width="49%" alt="ATAK: TURTLE-1 as a sensor marker with device-missing and new-device alert markers and the alerts in GeoChat (demo data)"> <img src="docs/wintak-classic.jpg" width="49%" alt="WinTAK: TURTLE-1 with the same alert markers and the alerts in chat (demo data)"></p>
 
-ATAK (left) and WinTAK (right): a LAN Turtle SD (TURTLE-SD, sensor marker) and an original LAN Turtle (TURTLE-MK1, facility marker), their alert markers and the same alerts in GeoChat. Mockups with demo data and a fictional map.
+ATAK (left) and WinTAK (right): a LAN Turtle (TURTLE-1) as a sensor marker, its device-missing and new-device alert markers, and the same alerts in GeoChat. Real ATAK and WinTAK with demo data.
 
 ## Modules
 
@@ -160,7 +160,7 @@ modules/
 docs/
 ├── logo.png                # TurtleTAK Classic Edition
 ├── menu-main.png           # the Configure menu (demo data)
-└── atak-classic.jpg, wintak-classic.jpg  # what TAK users see (mockups, demo data)
+└── atak-classic.jpg, wintak-classic.jpg  # what TAK users see (demo data)
 .github/
 ├── FUNDING.yml             # Buy Me a Coffee (Sponsor button)
 └── workflows/              # shellcheck on every push; turtletak attached to every release
